@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "updated": "2026-12-14T17:42:24Z",
+  "note": "CardKeyGate 卡密库(由 CardKeyManager 初始化)",
+  "apps": {
+    "LEIDA": {
+      "name": "阿尔比恩",
+      "keys": {
+        "3374MW9X49PJWUF3": {
+          "key": "3374-MW9X-49PJ-WUF3",
+          "note": "首批",
+          "created": "2026-12-14T17:42:22Z",
+          "expire": null,
+          "max_uses": 1,
+          "uses": 0,
+          "bind_machine": "",
+          "bind_on_first_use": false,
+          "machine": "",
+          "revoked": false,
+          "last_used": ""
+        }
+      }
+    }
+  }
+}
